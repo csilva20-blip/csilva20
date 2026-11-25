@@ -173,22 +173,16 @@ $image_elements = array_reduce($images, function($r,$o){
 
 
 	<footer class="footbar">
-		<div class="container grid gap">
-			<div class="col-xs-12 col-md-8">
-				<h1>Curls By Emma</h1>
-				<p>Hair care for every curl pattern.</p>
-			</div>
-			<nav class="col-xs-12 col-md-4 nav">
-				<ul>
-					<li><a href="#">Menu Link</a></li>
-					<li><a href="#">Menu Link</a></li>
-					<li><a href="#">Menu Link</a></li>
-					<li><a href="#">Menu Link</a></li>
-					<li><a href="#">Menu Link</a></li>
-					<li><a href="#">Menu Link</a></li>
-				</ul>
-			</nav>
+
+		<div class="card dark">
+			<h3>Sign Up Here</h3>
+			<p>Example for sign up info</p>
+			<form action="#" class="grid gap">
+				<div class="col-xs-12 col-md-8"><div class="hotdog"><input type="email" aria-label="Email address" placeholder="Email address"></div></div>
+				<div class="col-xs-12 col-md-4"><button class="form-button dark" type="submit">Sign up</button></div>
+			</form>
 		</div>
+
 	</footer>
 
 </body>

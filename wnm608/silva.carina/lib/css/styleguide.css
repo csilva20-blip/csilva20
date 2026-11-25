@@ -67,7 +67,11 @@ body {
 	background-color: var(--color-white2);
 	margin: 0;
 	font-size: 100%;
-	font-family:var(--font-sans-serif);
+	font-family: var(--font-sans-serif);
+
+	min-height: 100vh;
+	display: flex;
+	flex-direction: column;
 }
 
 
@@ -138,6 +142,7 @@ a:hover {
    ========================================================================== */
 
 .container {
+	width: 100%;
 	max-width: 1100px;
 	margin-right: auto;
 	margin-left: auto;
@@ -150,6 +155,9 @@ a:hover {
 
 .flex-stretch { flex: 1 1 auto }
 .flex-none { flex: none}
+.flex-gap {
+	gap: 0.5em;
+}
 
 
 .flex-align-center { align-items:center; } /* up and down */
@@ -409,7 +417,7 @@ a:hover {
 
 .view-window { 
 
-	height: 40vh;
+	height: 65vh;
 	position: relative;
 	overflow: hidden;
 	background-size:cover;
@@ -500,12 +508,11 @@ a:hover {
    ========================================================================== */
 
 .footbar {
-
+	margin-top: auto;
 	z-index: 1001;
 	background-color: var(--color-neutral-dark);
 	color: var(--color-white);
 	line-height: var(--header-height);
-
 }
 
 .footbar h1 {
@@ -658,6 +665,12 @@ a:hover {
 	cursor: pointer;
 	text-align: center;
 
+}
+
+.form-button-sort {
+	padding: 0.2em 1em;
+	background-color: var(--color-main-medium);
+	border: 2px solid var(--color-main-medium);
 }
 
 .form-button-small {

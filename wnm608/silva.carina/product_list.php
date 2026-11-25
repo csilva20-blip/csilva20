@@ -39,21 +39,21 @@
 						<div class="display-flex">
 
 							<!-- left: buttons, takes all the leftover space -->
-							<div class="flex-stretch display-flex">
+							<div class="flex-stretch display-flex flex-gap">
 								<div class="flex-none">
-									<button data-filter="collection" data-value="" type="button" class="form-button">All</button>
+									<button data-filter="collection" data-value="" type="button" class="form-button form-button-sort">All</button>
 								</div>
 								<div class="flex-none">
-									<button data-filter="collection" data-value="Cleanse" type="button" class="form-button">Cleanse</button>
+									<button data-filter="collection" data-value="Cleanse" type="button" class="form-button form-button-sort">Cleanse</button>
 								</div>
 								<div class="flex-none">
-									<button data-filter="collection" data-value="Restore" type="button" class="form-button">Restore</button>
+									<button data-filter="collection" data-value="Restore" type="button" class="form-button form-button-sort">Restore</button>
 								</div>
 								<div class="flex-none">
-									<button data-filter="collection" data-value="Shape" type="button" class="form-button">Shape</button>
+									<button data-filter="collection" data-value="Shape" type="button" class="form-button form-button-sort">Shape</button>
 								</div>
 								<div class="flex-none">
-									<button data-filter="collection" data-value="Seal" type="button" class="form-button">Seal</button>
+									<button data-filter="collection" data-value="Seal" type="button" class="form-button form-button-sort">Seal</button>
 								</div>
 							</div>
 
@@ -81,6 +81,19 @@
 
 		</div>
 	</div>
+
+	<footer class="footbar">
+
+		<div class="card dark">
+			<h3>Sign Up Here</h3>
+			<p>Example for sign up info</p>
+			<form action="#" class="grid gap">
+				<div class="col-xs-12 col-md-8"><div class="hotdog"><input type="email" aria-label="Email address" placeholder="Email address"></div></div>
+				<div class="col-xs-12 col-md-4"><button class="form-button dark" type="submit">Sign up</button></div>
+			</form>
+		</div>
+
+	</footer>
 
 </body>
 </html>

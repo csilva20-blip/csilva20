@@ -21,18 +21,36 @@ include_once "lib/php/functions.php";
 	?>
 
 
-	<div class="hero-window" style="background-image: url('img/terr.jpg')"></div>
+	<div class="hero-window" style="background-image: url('img/hero-banner.png')"></div>
 
 	<div class="container">
 
 
 		<div class="card">
 			<h3>Shop by collection</h3>
+			<br>
 
 			<?php include "sections/collection_grid.php"; ?>
-			
 		</div>
+
+
 	</div>
+
+		<div class="container">
+
+
+		<div class="card">
+			<h3>Featured Products</h3>
+			<br>
+			<?php include "sections/featured_product_list.php"; ?>
+		</div>
+
+
+	</div>
+
+
+
+
 
 
 	<footer class="footbar">
@@ -47,7 +65,6 @@ include_once "lib/php/functions.php";
 		</div>
 
 	</footer>
-
 </body>
 </html>
 

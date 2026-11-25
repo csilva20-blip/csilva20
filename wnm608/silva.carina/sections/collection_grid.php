@@ -4,23 +4,23 @@ $Collections = [
 
     [
         "id" => 0,
-        "name" => "Collection 1",
-        "image" => "img/unsplash000.jpg"
+        "name" => "Cleanse",
+        "image" => "img/cleanse-collection-thumbnail.png"
     ],
     [
         "id" => 1,
-        "name" => "Collection 2",
-        "image" => "img/unsplash001.jpg"
+        "name" => "Restore",
+        "image" => "img/restore-collection-thumbnail.png"
     ],
     [
         "id" => 2,
-        "name" => "Collection 3",
-        "image" => "img/unsplash002.jpg"
+        "name" => "Shape",
+        "image" => "img/shape-collection-thumbnail.png"
     ],
         [
         "id" => 4,
-        "name" => "Collection 4",
-        "image" => "img/unsplash003.jpg"
+        "name" => "Seal",
+        "image" => "img/seal-collection-thumbnail.png"
     ]
 ];
 

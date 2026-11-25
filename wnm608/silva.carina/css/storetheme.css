@@ -21,8 +21,6 @@ body {
 	font-size: 100%;
 	font-family:var(--font-sans-serif);
 
-	padding-bottom: 6em;
-
 }
 
 h1,
@@ -52,10 +50,10 @@ a:hover {
 
 .hero-window { 
 
-	height: 40vh;
+	height: 65vh;
 	position: relative;
 	overflow: hidden;
-	background-size:cover;
+	background-size:contain;
 	background-position: center;
 	background-attachment: fixed;
 	display: flex;
