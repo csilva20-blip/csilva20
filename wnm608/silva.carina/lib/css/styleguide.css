@@ -1,4 +1,4 @@
-@import url("https://use.typekit.net/wwn7kyq.css");
+ @import url("https://use.typekit.net/wwn7kyq.css");
 
 *, *::before, *::after { 
 	box-sizing: border-box; 
@@ -644,8 +644,8 @@ a:hover {
 
 .form-input.small {
 	margin: 0.05em;
-	padding: 0.4em 1em;
-	border-radius: 1em;
+	padding: 0.6em 1em;
+	border-radius: 2em;
 	font-size: 0.8em;
 	
 }
