@@ -30,7 +30,7 @@ $Collections = [
 	<?php foreach ($Collections as $collection): ?>
 		<div class="col-xs-6 col-md-3">
 			<figure class="figure collection product-overlay">
-				<a href="product_list.php?id=<?= $collection['id'] ?>">
+				<a href="product_list.php?collection=<?= urlencode($collection['name']) ?>">
 					<img src="<?= $collection['image'] ?>" alt="<?= htmlspecialchars($collection['name']) ?>">
 				</a>
 				<figcaption><?= htmlspecialchars($collection['name']) ?></figcaption>

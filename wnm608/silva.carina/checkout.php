@@ -17,7 +17,7 @@ $cart_total = array_reduce($cart_items, function($r,$o){return $r + $o->total;},
     <?php include "sections/navbar.php"; ?>
 
     <div class="container">
-        <div class="grid">
+        <div class="grid gap">
             <div class="col-xs-12 col-md-6 card">
                 <h2>Checkout</h2>
                 <hr>

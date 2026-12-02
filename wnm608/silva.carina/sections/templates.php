@@ -80,6 +80,8 @@ function cartListTemplate($r, $o) {
     HTML;
 }
 
+//Cart totals note, if there is no items in cart - shipping = 0 dollars, calculate shipping after address has been added. (or any type into this field)
+
 function cartTotals() {
 	$cart = getCartItems();
 	$cartprice = array_reduce($cart, function($r,$o){return $r + $o->total;},0);
@@ -115,6 +117,26 @@ function cartTotals() {
 
 
 	HTML; 
+}
+
+//How to create Recommended Product suggestions - include and call when implemented :) 
+
+//Ideas -- Collection, Hair type/ curl pattern,  
+
+
+// function recommendedProducts($а) {
+// $products = array_reduce($a, 'productListTemplate');
+// echo ‹<<HTML
+// ‹div class="grid gap productlist"›$products</div>
+// HTML;
+// }
+// function recommendedCategory ($cat,$limit=3) {
+// result = makeQuery(makeConn(), "SELECT * FROM 'products' WHERE category'='$cat' ORDER BY 'date_create' DESC LIMIT $1imit");
+// recommendedProducts($result);
+// function recommendedsimilar (Scat,$id=0,51imit=3) !
+// $result = makeQuery(makeConn(),"SELECT * FROM
+// products' WHErE 'category ='$cat' AND 'id' <>$id ORDER BY rand() LIMIT $1imit");
+// recommendedProducts ($result);
 }
 
 

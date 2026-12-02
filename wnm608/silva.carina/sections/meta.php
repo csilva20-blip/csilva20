@@ -2,7 +2,8 @@
 
 
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
 
 <base href="https://carinasilvaportfolio.com/csilva20/wnm608/silva.carina/">
 

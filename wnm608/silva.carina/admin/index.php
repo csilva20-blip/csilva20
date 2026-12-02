@@ -5,25 +5,25 @@ include "../lib/php/functions.php";
 
 $empty_product = (object)[
     "id" => "",
-    "sku" => "",
-    "handle" => "",
+    "sku" => "CC-SHP-004",
+    "handle" => "bounce-volumizing-mousse",
     "url" => "",
-    "title" => "",
-    "description" => "",
-    "instructions" => "",
-    "category" => "",
-    "collection" => "",
-    "tags" => "",
-    "size" => "",
-    "price" => "",
-    "compare_at_price" => "",
-    "status" => "",
-    "is_featured" => "",
-    "badge" => "",
-    "thumb_image_url" => "",
+    "title" => "Bounce | Volumizing Mousse",
+    "description" => "Lift without the weight. Bounce is an airy, aerosol-free mousse that gives curls full, springy body from root to tip. Hydrolyzed oat protein thickens each strand, flaxseed extract encourages clumping, and aloe and panthenol keep curls soft and hydrated, never crunchy. Small-batch and silicone-free, with a soft amber and vanilla scent.",
+    "instructions" => "Pump a small amount into your palm. Scrunch through damp sections, focusing on the roots, then diffuse or air-dry.",
+    "category" => "Mousse",
+    "collection" => "Shape / Define every coil.",
+    "tags" => "volume, body, oat-protein, flaxseed, aloe, panthenol, aerosol-free, silicone-free, small-batch, 2c-4c",
+    "size" => "8 oz",
+    "price" => "$28.00",
+    "compare_at_price" => "26.00",
+    "status" => "draft",
+    "is_featured" => "1",
+    "badge" => "NEW",
+    "thumb_image_url" => "bounce-placeholder.png",
     "images" => "",
-    "seo_title" => "",
-    "meta_description" => ""
+    "seo_title" => "Bounce | Volumizing Mousse for Curls & Coils",
+    "meta_description" => "Aerosol-free volumizing mousse for 2C-4C curls. Lightweight lift and soft, touchable hold without crunch or weight. Small-batch and silicone-free."
 ];
 
 
@@ -141,7 +141,9 @@ try {
             break;
 
         case 'delete':
-            // code...
+            $statement = $conn->prepare("DELETE FROM `products` WHERE id=?");
+            $statement->execute([$_GET['id']]);
+            header("location:{$_SERVER['PHP_SELF']}");
             break;
 
     } 
@@ -564,7 +566,7 @@ HTML;
 
             <?php
 
-            $result = makeQuery(makeConn(), "SELECT * FROM `products`");
+            $result = makeQuery(makeConn(), "SELECT * FROM `products` ORDER BY `date_created` DESC");
 
             echo array_reduce($result, 'productListItem', '');
 

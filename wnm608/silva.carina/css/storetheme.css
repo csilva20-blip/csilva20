@@ -95,12 +95,12 @@ textarea {
 	box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
 	overflow: hidden;
 	height: 100%;
-	transition: all 1s;
+	transition: all 0.5s;
 }
 
 .figure.product:hover {
 
-	box-shadow: 0 2px 5px rgba(100,0,0,0.35);
+	box-shadow: 0 2px 5px rgba(200,113,74,0.35);
 	
 }
 
@@ -165,6 +165,10 @@ textarea {
 	transform: translateY(12px);
 	transition: opacity 0.3s, transform 0.5s,background-color 0.4s, color 0.4s;
 
+}
+
+@media (hover: none) {
+  .form-button.add-to-cart { opacity: 1; transform: none; }
 }
 
 .figure.product:hover .add-to-cart,

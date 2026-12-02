@@ -7,7 +7,9 @@ const showResults = d => {
 };
 
 $(() => {
-	query({type:'products_all'}).then(showResults);
+	const c = new URLSearchParams(location.search).get("collection");
+
+	if (!c) query({type:'products_all'}).then(showResults);
 
 	$("#product-search").on("submit", function(e){
 		e.preventDefault();
@@ -34,4 +36,6 @@ $(() => {
 			                {type:'product_sort', column:'title', dir:'ASC'}
 		).then(showResults);
 	})
+
+	if (c) $(`[data-filter][data-value="${c}"]`).trigger("click");
 })
