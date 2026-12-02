@@ -137,7 +137,7 @@ function cartTotals() {
 // $result = makeQuery(makeConn(),"SELECT * FROM
 // products' WHErE 'category ='$cat' AND 'id' <>$id ORDER BY rand() LIMIT $1imit");
 // recommendedProducts ($result);
-}
+//}
 
 
 

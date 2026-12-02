@@ -22,10 +22,10 @@
 
 
 				<form method="post" action="cart_actions.php?action=add-to-cart">
-					<input type="hidden" name="product-id" value="$o->id">
-					<input type="hidden" name="product-amount" value="1">
-					<input type="hidden" name="product-size" value="$o->size">
-					<button type="submit" class="form-button add-to-cart">Add to cart</button>
+				    <input type="hidden" name="product-id" value="<?= $o->id ?>">
+				    <input type="hidden" name="product-amount" value="1">
+				    <input type="hidden" name="product-size" value="<?= htmlspecialchars($o->size) ?>">
+				    <button type="submit" class="form-button add-to-cart">Add to cart</button>
 				</form>
 			</div>
 			<figcaption>

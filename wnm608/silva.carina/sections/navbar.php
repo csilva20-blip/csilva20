@@ -8,7 +8,7 @@ include_once "lib/php/functions.php";
 <header class="navbar">
 	<div class="container display-flex">
 		<div class="flex-none">
-			<h1>Store</h1>
+			<h1>Clay & Coil</h1>
 		</div>
 
 		<div class="flex-stretch"></div>
